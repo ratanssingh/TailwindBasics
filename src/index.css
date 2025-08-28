@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Optional: light design tweaks */
+:root {
+  color-scheme: light;
+}
