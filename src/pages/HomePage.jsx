@@ -36,7 +36,12 @@ export default function HomePage() {
 
       <Section title="3) List Styling">
         <ul className="list-disc list-inside pl-5 space-y-1">
-          {["HTML Utilities", "Responsive Design", "Hover & Focus States", "Layout with Flex & Grid"].map((item) => (
+          {[
+            "HTML Utilities",
+            "Responsive Design",
+            "Hover & Focus States",
+            "Layout with Flex & Grid",
+          ].map((item) => (
             <li key={item} className="hover:text-blue-600 cursor-pointer">
               {item}
             </li>
@@ -55,12 +60,46 @@ export default function HomePage() {
       <Section title="6) Input Form">
         <Form />
       </Section>
-      
+
       <Section title="7) Responsive Grid (6 Cards)">
         <ResponsiveGrid />
       </Section>
-      <section id="mini" className="bg-white rounded-xl shadow-sm p-6 space-y-8">
-        <h3 className="text-lg font-semibold">8) Mini Responsive Page</h3>
+      <section className="my-12">
+        <h2 className="text-3xl font-bold text-center text-gray-800 mb-8">
+          8) Features Section (6 Cards with Images)
+        </h2>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <Card
+            title="Web Development"
+            description="Build modern, fast, and beautiful websites from scratch using the latest technologies."
+            imageUrl="https://images.unsplash.com/photo-1498050108023-c5249f4df085"
+          />
+          <Card
+            title="Software Development"
+            description="Create robust and scalable software solutions for complex business problems."
+            imageUrl="https://images.unsplash.com/photo-1555066931-4365d14bab8c"
+          />
+          <Card
+            title="UI/UX Design"
+            description="Design intuitive and engaging user interfaces that provide a delightful user experience."
+            imageUrl="https://images.unsplash.com/photo-1581291518857-4e27b48ff24e"
+          />
+          <Card
+            title="Mobile App Development"
+            description="Develop cross-platform mobile apps with smooth performance and great design."
+            imageUrl="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"
+          />
+          <Card
+            title="Cloud Solutions"
+            description="Leverage the power of the cloud to build scalable, reliable, and secure applications."
+            imageUrl="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2"
+          />
+          <Card
+            title="AI & Machine Learning"
+            description="Integrate AI-powered solutions to automate tasks and enhance decision making."
+            imageUrl="https://images.unsplash.com/photo-1504384308090-c894fdcc538d"
+          />
+        </div>
       </section>
 
       <footer className="text-center text-sm text-gray-500">
